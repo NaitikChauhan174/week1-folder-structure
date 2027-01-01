@@ -26,7 +26,7 @@ urlpatterns = [
     path('orders/',include('apps.orders.urls')),
     path('dashboard/', include('apps.admin_web.urls')),
     path('payments/', include('apps.payments.urls')),
-    path('contect/', include('apps.enquiries.urls')),
+    path('contact/', include('apps.enquiries.urls')),
 ]
 
 if settings.DEBUG:
